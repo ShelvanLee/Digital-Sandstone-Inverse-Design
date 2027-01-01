@@ -1,0 +1,28 @@
+# Local Python environments and build products
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# Local reproductions
+/Data/fig/
+/inputs/
+/replay/
+/replay-*/
+# Keep private submission materials outside the repository
+*.docx
+*.enl
+*.enlx
+*.Data/

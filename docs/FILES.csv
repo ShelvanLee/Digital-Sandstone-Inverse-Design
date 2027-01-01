@@ -1,0 +1,83 @@
+path,description,records_or_arrays,columns
+.gitattributes,Preserve file bytes and mark binary formats for Git.,,
+.gitignore,"Exclude local solver output, working files and Python environments from Git.",,
+CITATION.cff,Dataset citation for the repository version.,,
+Data/Benchmarks/Benchmark_designs.npz,"Voxel labels for the schedule, reversible and higher-target benchmarks, including references.",1342,
+Data/Benchmarks/Deletion_tests.csv,Native residual moduli and limiting reductions for two removal regions per task.,72,name | d | r | low | ref | cap | error
+Data/Benchmarks/Higher_target_trials.csv,Native trials for the screened 20% and 30% regional targets.,165,name | d | t | j | m | g | h | loss | hit
+Data/Benchmarks/Reversible_refined.csv,Second-level moduli changes and acceptance for the selected reversible designs.,36,name | d | key | loss1 | g | h | loss | hit | err
+Data/Benchmarks/Reversible_trials.csv,Native benchmark history allowing reversal of earlier exchanges.,168,name | d | j | key | m | g | h | loss | hit | err
+Data/Benchmarks/Schedule_refined.csv,Second-level moduli of selected designs and original windows for schedule comparisons.,231,name | key | k | Ex | Ey | Ez | err
+Data/Benchmarks/Schedule_trials.csv,"Native schedule histories, including 12 undeformed reference rows indexed by d = -1.",1301,name | d | method | j | m | cost | key | g | h | loss | hit | Ex | Ey | Ez | error
+Data/Candidates.npz,Native label grids for the recorded visits of groups A through D.,852,
+Data/Central_region.csv,Central deletion bounds for the separate parent specimens.,18,tag | region | d | oldcap | newcap | l1 | l2 | e1 | e2 | err
+Data/Code/README.md,Execution stages and limits of the optional solver replay.,,
+Data/Code/base.py,Assemble and solve constrained elastic systems and evaluate geometric and deletion tests.,,
+Data/Code/common78.py,"Shared loading, hashing and result lookup functions for the comparison scripts.",,
+Data/Code/confirm77.py,Complete second-level checks for matched pairs.,,
+Data/Code/design.py,"Construct ordered exchanges and evaluate fixed, adaptive and screened schedules.",,
+Data/Code/energy.py,Compute refined retained-skeleton energies by direct integration.,,
+Data/Code/evolve.py,Recompute scores and allow reversals in the equal-budget comparison.,,
+Data/Code/factorial.py,Evaluate score and layer restrictions in the four-group comparison.,,
+Data/Code/fields77.py,Return displacement fields under single-direction loading.,,
+Data/Code/hex8.py,Eight-node brick operators and reference finite element routines.,,
+Data/Code/paired.py,Construct and solve matched high- and low-score exchange pairs.,,
+Data/Code/projection.py,Integrate native displacement corrections over the retained solid.,,
+Data/Code/provenance.tsv,Relative names and original hashes of study scripts before functions were packaged.,15,Original source | SHA256 before packaging
+Data/Code/refine.py,Recompute selected geometries on a subdivided grid.,,
+Data/Code/run.py,Stage the original windows and launch numerical modules in dependency order.,,
+Data/Code/targets.py,Check regional deletion limits and search the two higher targets.,,
+Data/Controls.npz,Two selected synthetic sequences and all enumerated members in the two Figure 3 families.,264,
+Data/Embedding.csv,Responses before and after adding surrounding rock to selected designs.,35,name | d | t | key | g1 | h1 | hit1 | g2 | h2 | loss2 | hit2 | pad | pitch | components0 | components1 | X0 | Y0 | Z0 | Ex | Ey | Ez | error | g | h | loss | hit
+Data/Figures.py,Generate the six manuscript figures from the archived inputs and results.,,
+Data/Geometry.csv,Removal-site counts and proximity to original pores for each matched design.,72,name | d | type | moved | detached | adjacent
+Data/Group_B_mesh3.csv,Third-level results for the 28 successful group B cases and their array links.,28,name | method | d | key | hit2 | g3 | h3 | loss3 | hit3 | change | stable | array
+Data/Origins.csv,"Source identifiers, file names, offsets, checksum coverage and recoded window hashes.",12,window | source | source_file | z | y | x | n | input_sha256 | input_hash_scope | recoded_sha256
+Data/Parent_windows.csv,Locations and phase counts of larger parent cubes in separate experiments.,12,name | n | pitch | z | y | x | tries | phi | minZ | p0 | p1 | p2 | p3 | p4 | p5 | p6 | p7 | p8 | sha
+Data/Parker_Z.csv,Parker1 under Z loading at three targets plus the reference across mesh levels.,12,k | target | m | Ex | Ey | Ez | g | h | loss | hit | err
+Data/README.md,"Scientific context, variable conventions, specimen naming and links to tables and figures.",,
+Data/Specimens.npz,"Original sandstone windows, matched pairs, group selections and Parker target series.",229,
+Data/Windows.csv,"Coordinates, phase counts, porosity and pitch of the 12 main sandstone windows.",12,window | z | y | x | pitch_um | porosity | pore | soft | quartz | feldspar | dense
+Data/bands.csv,"Exact and bounded target intervals by family, tolerance and tree depth.",120,family | d | eta | delta | depth | total | passCount | pruned | bands | best | trueWidth | soloWidth | outerWidth | unknown | at10
+Data/bc.csv,Sliding and restrained platen comparisons on larger parent cubes.,8,key | kind | X0 | Y0 | Z0 | Ex | Ey | Ez | g | h | loss | hit
+Data/cross_solver.csv,Independent reaction and energy comparisons for selected sandstone designs.,141,name | key | d | E | cpu | rel | reaction | energy
+Data/direct.csv,Small-cube independent solver and bound checks including three Ruhr responses.,348,key | d | L | E | T | solverErr | boundErr
+Data/endpoints.csv,Refined energy terms on the exchanged and retained material with expanded grid hashes.,72,name | d | type | m | A | X | cap | g | r | s | k | v | commonA | commonX | net | error | hash2
+Data/extended.csv,Selected higher-target results on two grids after regional screening.,33,name | d | t | key | m | g1 | h1 | hit1 | g2 | h2 | loss2 | hit2 | err
+Data/extended3.csv,Third-level results for the higher-target checks.,6,key | d | t | g | h | loss | hit | err
+Data/last.csv,Additional subdivisions and final checks for successful regional designs.,27,name | method | d | key | hit2 | g3 | h3 | loss3 | hit3 | change | stable | last | g | h | pass
+Data/materials.csv,Effects of changing the assumed elastic material assignments.,204,name | d | key | model | k | g | h | loss | hit | err
+Data/methods.csv,Success totals and budget statistics by benchmark method in Table 3.,8,method | at6 | at12 | at15 | at18 | fine | strict | protect | budget | new | previous
+Data/outcomes.csv,"Selected design, cost and acceptance at each budget for each benchmark task.",288,name | external | d | method | budget | at6 | at12 | at15 | at18 | key | fine | strict | protect | g | h
+Data/paired.csv,High minus low differences in the energy terms at two resolutions for Figure 2.,36,name | d | g1 | k1 | v1 | r1 | s1 | direct1 | rest1 | ratio1 | g2 | k2 | v2 | r2 | s2 | direct2 | rest2 | ratio2 | core | new | flip | change_pp
+Data/pairs.csv,"Native matched exchanges, moduli, bounds and energy terms.",72,name | d | type | m | g | h | loss | hit | E0 | E | T | L | core | r | s | k | v | err
+Data/pairs2.csv,"Refined matched reductions, transverse deviations and deletion limits.",72,name | d | type | m | g | h | loss | hit | cap
+Data/points.csv,Three moduli per enumerated member or auxiliary material envelope.,520,key | X | Y | Z | error | actual
+Data/projection.csv,Native energy checks by displacement-difference integration.,72,name | d | type | r | s | k | v | error | solver
+Data/removed_by_layer.csv,Counts of removals at each layer along the loading axis.,142,name | d | group | z0 | z1 | z2 | z3 | z4 | z5 | z6 | z7 | z8 | z9 | z10 | z11 | z12 | z13 | z14 | z15
+Data/reopen.csv,Additional refined regional search trials.,20,name | d | t | r | m | g | h | loss | hit | err
+Data/same.csv,"Synthetic slice arrangements, stiffness bounds, stress and connectivity measures.",70,key | M | H | T | E | vm95 | Cz | Cy | Cx | fraction | sx | sy | sz
+Data/same_grid.csv,Mesh subdivision study for two selected slice sequences.,8,key | k | E
+Data/scales.csv,Matched exchanges redesigned on nested windows of different sizes.,36,sample | y | start | tries | n | phi | m | type | g | h | loss | hit | E0 | E | T | err
+Data/screen2.csv,Regional deletion limits at native and second-level resolution.,72,name | d | r | g1 | g2 | err
+Data/single.csv,"Two individual exchanges, their combined response and interaction.",36,name | d | g1 | g2 | g12 | r1 | r2 | r12 | interaction
+Data/tasks.csv,"Selected A–D designs, native and refined outcomes, layer measures and empty paths.",144,name | d | group | layer | maxm | cost | key | m | j | g1 | h1 | loss1 | hit1 | g | h | loss | hit | Ex | Ey | Ez | peak | end | nextEdge | atLayer | distance | source | error | hash | core | new | abs_pp | fail_g | fail_h | firstMovable | firstMajor | singleMajor | selectedEdge | empty
+Data/tree.csv,Nested subsets and keys to their lower and upper material envelopes.,466,f | level | prefix | lower | upper | size
+Data/trials.csv,"Ordered A–D visits with native moduli, cost indices, reuse tags and hashes.",852,name | d | group | j | m | key | Ex | Ey | Ez | g | h | loss | hit | source | error | hash
+Data/verified_relax.csv,"Admissible subsets, enumerated extrema and relaxed stiffness bounds.",192,family | permitted | n | count | d | lower | minE | maxE | upper | slack
+Data/verify.py,"Check numerical identities, table summaries and geometry links with NumPy.",,
+LICENSE.md,"Source citations, rights, license scope, transformations and software assistance.",,
+README.md,"Research question, four figures, main results and verification commands.",,
+SHA256SUMS.txt,SHA-256 digests of all other archived files using relative paths.,,
+compare_replay.py,"Compare the main solver replay against archived histories, geometries and responses.",,
+docs/ARRAY_INDEX.csv,"Each NPZ key, shape, data type and SHA-256 of C-order label bytes.",2687,path | key | dtype | nz | ny | nx | sha256_c_order
+docs/FILES.csv,"Inventory of archive files, individual descriptions and counts.",82,path | description | records_or_arrays | columns
+docs/REPRODUCIBILITY.md,"Installation, verification, figure generation, numerical replay and scope.",,
+docs/VARIABLES.md,"Column definitions, dimensions, units, joins, cost accounting and missing values.",,
+docs/figures/Fig1.png,Matched P1 designs with shared filling sites and distinct removal locations.,,
+docs/figures/Fig2.png,Energy partition and mesh comparison across 36 pairs.,,
+docs/figures/Fig4.png,Outcomes for the four groups and 36 tasks per group.,,
+docs/figures/Fig6.png,P1 designs and moduli for three reduction targets.,,
+examples/key_results.py,Compute the main results from tables using only the Python standard library.,,
+requirements.txt,Pinned Python packages for analysis and plots. Install CUDA PyTorch separately.,,
+validate_archive.py,"Verify file integrity, label conservation, designs, budgets and selected paper results.",,

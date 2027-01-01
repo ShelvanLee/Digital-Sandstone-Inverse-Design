@@ -1,0 +1,4 @@
+# Keep the reference files byte-identical on all operating systems.
+* -text
+*.png binary
+*.npz binary

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and the source images identified in LICENSE.md."
+type: dataset
+title: "Data and code for inverse design of directional stiffness in digital sandstone by ordered voxel exchanges"
+version: "1.0.0"
+authors:
+  - family-names: Li
+    given-names: Xifan
+  - family-names: Cai
+    given-names: Yangyang
+  - family-names: Zou
+    given-names: Yan
+  - family-names: Wang
+    given-names: Yuhua
+  - family-names: Liu
+    given-names: Lei
+  - family-names: Wan
+    given-names: Yong
+keywords:
+  - digital sandstone
+  - inverse design
+  - directional stiffness
+  - finite elements
+  - strain energy
+  - voxel exchanges
